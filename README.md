@@ -1,3 +1,9 @@
+## Contexto
+
+Este projeto foi desenvolvido originalmente como parte de um desafio prático do bootcamp de cibersegurança da [DIO](https://www.dio.me/).
+
+A implementação e sua evolução são iniciativas independentes, voltadas ao aprendizado e à experimentação com o padrão Agent Skills.
+
 # Nmap Port Scan
 
 Uma Agent Skill para auxiliar estudantes iniciantes no aprendizado do Nmap, utilizando uma abordagem prática e orientada.
